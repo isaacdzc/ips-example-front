@@ -1,0 +1,18 @@
+[
+  {
+    "id": "pat-001",
+    "documentId": "1020456789",
+    "password": "1234",
+    "fullName": "Carlos Alberto Mendoza",
+    "email": "carlos.mendoza@correo.com",
+    "phone": "3104567890"
+  },
+  {
+    "id": "pat-002",
+    "documentId": "52987654",
+    "password": "1234",
+    "fullName": "María Elena Gómez",
+    "email": "maria.gomez@correo.com",
+    "phone": "3159876543"
+  }
+]

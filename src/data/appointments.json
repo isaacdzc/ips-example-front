@@ -1,0 +1,30 @@
+[
+    {
+        "id": "appt-9001",
+        "patientId": "pat-001",
+        "doctorId": "doc-vis-01",
+        "doctorName": "Dra. Laura Sofía Gómez",
+        "specialtyArea": "VISUAL_HEALTH",
+        "specialtyName": "Optometría Clínica",
+        "location": "Sede Principal — Consultorio 204",
+        "date": "2026-12-10",
+        "dateLabel": "Jueves 10 de diciembre de 2026",
+        "time": "09:00 AM",
+        "notes": "Control anual de agudeza visual",
+        "status": "CONFIRMED"
+    },
+    {
+        "id": "appt-9002",
+        "patientId": "pat-002",
+        "doctorId": "doc-aud-01",
+        "doctorName": "Dra. Carolina Ruiz Mejía",
+        "specialtyArea": "AUDITORY_HEALTH",
+        "specialtyName": "Audiología Diagnóstica",
+        "location": "Sede Norte — Unidad Auditiva 102",
+        "date": "2026-12-12",
+        "dateLabel": "Sábado 12 de diciembre de 2026",
+        "time": "10:30 AM",
+        "notes": "Audiometría tonal",
+        "status": "CONFIRMED"
+    }
+]
