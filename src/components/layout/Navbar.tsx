@@ -1,4 +1,5 @@
 import { NavLink, useNavigate } from 'react-router-dom';
+import poliLogo from '../../assets/logo-poli.png';
 import { announceSpeech } from '../../hooks/useFocusSpeech';
 import { useAppDispatch, useAppSelector } from '../../store';
 import { logoutUser, toggleVoiceFeedback } from '../../store/authSlice';
@@ -31,13 +32,21 @@ export function Navbar() {
     return (
         <header className="navbar">
             <div className="navbar-inner">
-                <NavLink
-                    to={isAuthenticated ? '/' : '/login'}
-                    className="navbar-brand"
-                    aria-label="IPS Example, ir al inicio"
-                >
-                    IPS Example
-                </NavLink>
+                <div className="navbar-brand-group">
+                    <img
+                        src={poliLogo}
+                        alt="Logo Politécnico Grancolombiano"
+                        className="navbar-university-logo"
+                    />
+                    <span className="navbar-divider" aria-hidden="true" />
+                    <NavLink
+                        to={isAuthenticated ? '/' : '/login'}
+                        className="navbar-brand"
+                        aria-label="IPS Example, ir al inicio"
+                    >
+                        IPS Example
+                    </NavLink>
+                </div>
 
                 <nav aria-label="Navegación principal">
                     <ul className="navbar-links">
