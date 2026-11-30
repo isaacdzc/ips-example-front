@@ -131,24 +131,6 @@ export function LoginPage() {
                         </AccessibleButton>
                     </div>
                 </form>
-
-                <aside
-                    aria-label="Credenciales de prueba"
-                    style={{
-                        marginTop: '1.5rem',
-                        padding: '1rem',
-                        backgroundColor: 'var(--color-bg)',
-                        borderRadius: 'var(--radius-md)',
-                        border: '1px solid var(--color-border-subtle)',
-                        fontSize: '0.9375rem',
-                    }}
-                >
-                    <strong>Usuarios de prueba disponibles:</strong>
-                    <ul style={{ margin: '0.5rem 0 0 0', paddingLeft: '1.25rem' }}>
-                        <li>Documento: 1020456789 — Contraseña: 1234</li>
-                        <li>Documento: 52987654 — Contraseña: 1234</li>
-                    </ul>
-                </aside>
             </section>
         </div>
     );
