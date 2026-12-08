@@ -1,0 +1,13 @@
+{
+  "name": "@ips/shared-ui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/index.css"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

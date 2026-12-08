@@ -1,0 +1,8 @@
+{
+  "name": "@ips/mock-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": { "@ips/shared-ui": "1.0.0" }
+}
